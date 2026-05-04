@@ -64,5 +64,3 @@ spec:
       port: 80 
       targetPort: 80 
   type: ClusterIP 
-
-kubectl config view --flatten --minify > config-portable
